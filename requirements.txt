@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+pymupdf
+python-docx
+sentence-transformers
+chromadb
+google-genai
+python-dotenv
+streamlit
+pytest
